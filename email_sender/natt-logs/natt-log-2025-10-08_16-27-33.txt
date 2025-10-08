@@ -1,0 +1,73 @@
+[16:27:33][PluginLoader][INFO] No plugins found.
+[16:27:33][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[16:27:33][NATTCore][INFO] Working directory path: C:\Users\p\Desktop\AP5VS\email_sender
+[16:27:33][NATTCore][INFO] Start loading of the configuration file ...
+[16:27:34][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads)
+[16:27:34][NATTCore][INFO] Configuration loading done
+[16:27:34][NATTCore][INFO] Start building test structure according to the configuration ...
+[16:27:34][NATTCore][INFO] Test structure ...
+[16:27:34][NATTCore][INFO] Test structure building done
+[16:27:34][NATTCore][INFO] Start test executing ...
+[16:27:34][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[16:27:34][NATTCore][INFO] Starts execution on the root keyword  ...
+[16:27:34][MessageBuffer][INFO] Message buffer created for module with name: server-1
+[16:27:34][SMTPEmailServer][INFO] (server-1) SMTP Email Server is listening on port: 9999
+[16:27:34][TestSuiteKw][INFO] Test case 'Test odeslání emailu' starts executing now
+[16:27:34][MessageBuffer][INFO] Message buffer created for module with name: default
+[16:27:34][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+[16:27:34][ProcessManager][INFO] New PID (10656) added to file
+[16:27:34][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[16:27:34][ProcessManager][INFO] PID (10656) removed from file
+[16:27:34][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[16:27:39][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[16:27:39][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 0
+[16:27:39][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Expected value '1,000000' must be same as the value of the variable '0')
+[16:27:39][WaitKw][INFO] Waiting: 500 ms
+[16:27:40][TestSuiteKw][ERROR] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test odeslání emailu' failed
+[16:27:40][MessageBuffer][INFO] Message buffer cleared
+[16:27:40][TestSuiteKw][INFO] Test case 'Test obsahu emailu 1' starts executing now
+[16:27:40][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+[16:27:40][ProcessManager][INFO] New PID (29816) added to file
+[16:27:40][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[16:27:41][ProcessManager][INFO] PID (29816) removed from file
+[16:27:41][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[16:27:45][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[16:27:45][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 
+[16:27:45][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable '' must equals expected text 'Text Message')
+[16:27:45][WaitKw][INFO] Waiting: 500 ms
+[16:27:46][TestSuiteKw][ERROR] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test obsahu emailu 1' failed
+[16:27:46][MessageBuffer][INFO] Message buffer cleared
+[16:27:47][TestSuiteKw][INFO] Test case 'Test obsahu emailu 2' starts executing now
+[16:27:47][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1111 'Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.'
+[16:27:47][ProcessManager][INFO] New PID (12584) added to file
+[16:27:47][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[16:27:47][ProcessManager][INFO] PID (12584) removed from file
+[16:27:47][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[16:27:52][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[16:27:52][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 
+[16:27:52][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable '' must contains expected text 'Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.')
+[16:27:52][WaitKw][INFO] Waiting: 500 ms
+[16:27:52][TestSuiteKw][ERROR] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test obsahu emailu 2' failed
+[16:27:52][MessageBuffer][INFO] Message buffer cleared
+[16:27:53][TestSuiteKw][INFO] Test case 'Test odeslání neplatného emailu' starts executing now
+[16:27:53][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com
+[16:27:53][ProcessManager][INFO] New PID (25276) added to file
+[16:27:53][WaitKw][INFO] Waiting: 3000 ms
+[16:27:53][ProcessManager][INFO] PID (25276) removed from file
+[16:27:53][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[16:27:56][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 0
+[16:27:56][WaitKw][INFO] Waiting: 500 ms
+[16:27:56][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test odeslání neplatného emailu' passed
+[16:27:57][MessageBuffer][INFO] Message buffer cleared
+[16:27:57][MessageBuffer][INFO] Message buffer cleared
+[16:27:57][MessageBuffer][INFO] Message buffer cleared
+[16:27:57][SMTPEmailServer][INFO] (server-1) SMTP email server [server-1] terminated
+[16:27:57][NATTCore][INFO] Test executing finished
+[16:27:57][NATTCore][INFO] Start generating test report
+[16:27:58][TestReportGenerator][INFO] Report saved to file
+[16:27:58][NATTCore][WARNING] Failed test cases: "Test odeslání emailu", "Test obsahu emailu 1", "Test obsahu emailu 2"
+[16:27:58][NATTCore][INFO] Final score: 1,000000
+[16:27:58][NATTCore][ERROR] Testing done. Leaving status: FAILED

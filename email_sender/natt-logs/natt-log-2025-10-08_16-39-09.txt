@@ -1,0 +1,26 @@
+[16:39:09][PluginLoader][INFO] No plugins found.
+[16:39:09][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[16:39:09][NATTCore][INFO] Working directory path: C:\Users\p\Desktop\AP5VS\email_sender
+[16:39:09][NATTCore][INFO] Start loading of the configuration file ...
+[16:39:09][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads)
+[16:39:09][NATTCore][INFO] Configuration loading done
+[16:39:09][NATTCore][INFO] Start building test structure according to the configuration ...
+[16:39:09][NATTCore][INFO] Test structure ...
+[16:39:09][NATTCore][INFO] Test structure building done
+[16:39:09][NATTCore][INFO] Start test executing ...
+[16:39:10][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[16:39:10][NATTCore][INFO] Starts execution on the root keyword  ...
+[16:39:10][MessageBuffer][INFO] Message buffer created for module with name: server-1
+[16:39:10][SMTPEmailServer][INFO] (server-1) SMTP Email Server is listening on port: 9999
+[16:39:10][TestSuiteKw][INFO] Test case 'Test odeslání emailu' starts executing now
+[16:39:10][MessageBuffer][INFO] Message buffer created for module with name: default
+[16:39:10][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+[16:39:10][ProcessManager][INFO] New PID (28232) added to file
+[16:39:10][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[16:39:10][ProcessManager][INFO] PID (28232) removed from file
+[16:39:10][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[16:39:15][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[16:39:15][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 0

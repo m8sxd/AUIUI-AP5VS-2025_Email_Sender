@@ -1,0 +1,17 @@
+[16:56:47][PluginLoader][INFO] No plugins found.
+[16:56:47][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[16:56:47][NATTCore][INFO] Working directory path: C:\Users\p\Desktop\AP5VS\email_sender
+[16:56:47][NATTCore][INFO] Start loading of the configuration file ...
+[16:56:48][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads)
+[16:56:48][NATTCore][INFO] Configuration loading done
+[16:56:48][NATTCore][INFO] Start building test structure according to the configuration ...
+[16:56:48][NATTCore][INFO] Test structure ...
+[16:56:48][NATTCore][INFO] Test structure building done
+[16:56:48][NATTCore][INFO] Start test executing ...
+[16:56:48][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[16:56:48][NATTCore][INFO] Starts execution on the root keyword  ...
+[16:56:48][MessageBuffer][INFO] Message buffer created for module with name: server-1
+[16:56:48][SMTPEmailServer][INFO] (server-1) SMTP email server [server-1] terminated

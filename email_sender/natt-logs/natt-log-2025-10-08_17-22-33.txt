@@ -1,0 +1,109 @@
+[17:22:33][PluginLoader][INFO] No plugins found.
+[17:22:33][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[17:22:33][NATTCore][INFO] Working directory path: C:\Users\p\Desktop\AP5VS\email_sender
+[17:22:33][NATTCore][INFO] Start loading of the configuration file ...
+[17:22:34][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads)
+[17:22:34][NATTCore][INFO] Configuration loading done
+[17:22:34][NATTCore][INFO] Start building test structure according to the configuration ...
+[17:22:34][NATTCore][INFO] Test structure ...
+[17:22:34][NATTCore][INFO] Test structure building done
+[17:22:34][NATTCore][INFO] Start test executing ...
+[17:22:34][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[17:22:34][NATTCore][INFO] Starts execution on the root keyword  ...
+[17:22:34][MessageBuffer][INFO] Message buffer created for module with name: server-1
+[17:22:34][SMTPEmailServer][INFO] (server-1) SMTP Email Server is listening on port: 9999
+[17:22:34][TestSuiteKw][INFO] Test case 'Test odeslání emailu' starts executing now
+[17:22:34][MessageBuffer][INFO] Message buffer created for module with name: default
+[17:22:34][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+[17:22:34][ProcessManager][INFO] New PID (29720) added to file
+[17:22:34][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[17:22:34][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 220 /127.0.0.1 GreenMail SMTP Service v1.6.1 ready'
+[17:22:34][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250-/127.0.0.1'
+[17:22:34][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 AUTH PLAIN LOGIN'
+[17:22:34][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 OK'
+[17:22:34][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 OK'
+[17:22:34][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 354 Start mail input; end with <CRLF>.<CRLF>'
+[17:22:35][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 OK'
+[17:22:35][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Upozornění: Očekávaná odpověď 221 nebyla přijata.'
+[17:22:35][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'E-mail úspěšně odeslán na recipient@email.com přes localhost:9999'
+[17:22:35][MessageBuffer][INFO] Message added to buffer [ Mod: server-1 | Tag: Subject1 ] Content: 'Text Message'
+[17:22:35][WaitUntilKw][INFO] Action triggered from module 'server-1'
+[17:22:35][NATTContext][INFO] Data has been stored in to the variable 'server-1-action-msg'. Data value: Text Message
+[17:22:35][WaitUntilKw][INFO] Action was invoked. Elapsed time: 249 ms
+[17:22:35][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 1
+[17:22:35][WaitKw][INFO] Waiting: 500 ms
+[17:22:35][ProcessManager][INFO] PID (29720) removed from file
+[17:22:35][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[17:22:35][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test odeslání emailu' passed
+[17:22:35][MessageBuffer][INFO] Message buffer cleared
+[17:22:36][TestSuiteKw][INFO] Test case 'Test obsahu emailu 1' starts executing now
+[17:22:36][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+[17:22:36][ProcessManager][INFO] New PID (21200) added to file
+[17:22:36][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 220 /127.0.0.1 GreenMail SMTP Service v1.6.1 ready'
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250-/127.0.0.1'
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 AUTH PLAIN LOGIN'
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 OK'
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 OK'
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 354 Start mail input; end with <CRLF>.<CRLF>'
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 OK'
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: server-1 | Tag: Subject1 ] Content: 'Text Message'
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Upozornění: Očekávaná odpověď 221 nebyla přijata.'
+[17:22:36][WaitUntilKw][INFO] Action triggered from module 'server-1'
+[17:22:36][NATTContext][INFO] Data has been stored in to the variable 'server-1-action-msg'. Data value: Text Message
+[17:22:36][WaitUntilKw][INFO] Action was invoked. Elapsed time: 187 ms
+[17:22:36][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: Text Message
+[17:22:36][WaitKw][INFO] Waiting: 500 ms
+[17:22:36][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'E-mail úspěšně odeslán na recipient@email.com přes localhost:9999'
+[17:22:36][ProcessManager][INFO] PID (21200) removed from file
+[17:22:36][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[17:22:36][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test obsahu emailu 1' passed
+[17:22:37][MessageBuffer][INFO] Message buffer cleared
+[17:22:37][TestSuiteKw][INFO] Test case 'Test obsahu emailu 2' starts executing now
+[17:22:37][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1111 'Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.'
+[17:22:37][ProcessManager][INFO] New PID (21152) added to file
+[17:22:37][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 220 /127.0.0.1 GreenMail SMTP Service v1.6.1 ready'
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250-/127.0.0.1'
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 AUTH PLAIN LOGIN'
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 OK'
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 OK'
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: server-1 | Tag: Subject1111 ] Content: 'Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.'
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 354 Start mail input; end with <CRLF>.<CRLF>'
+[17:22:37][WaitUntilKw][INFO] Action triggered from module 'server-1'
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: '<- 250 OK'
+[17:22:37][NATTContext][INFO] Data has been stored in to the variable 'server-1-action-msg'. Data value: Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Upozornění: Očekávaná odpověď 221 nebyla přijata.'
+[17:22:37][WaitUntilKw][INFO] Action was invoked. Elapsed time: 209 ms
+[17:22:37][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
+[17:22:37][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'E-mail úspěšně odeslán na recipient@email.com přes localhost:9999'
+[17:22:37][WaitKw][INFO] Waiting: 500 ms
+[17:22:37][ProcessManager][INFO] PID (21152) removed from file
+[17:22:37][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[17:22:38][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test obsahu emailu 2' passed
+[17:22:38][MessageBuffer][INFO] Message buffer cleared
+[17:22:39][TestSuiteKw][INFO] Test case 'Test odeslání neplatného emailu' starts executing now
+[17:22:39][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com
+[17:22:39][ProcessManager][INFO] New PID (11688) added to file
+[17:22:39][WaitKw][INFO] Waiting: 3000 ms
+[17:22:39][ProcessManager][INFO] PID (11688) removed from file
+[17:22:39][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[17:22:39][ExternalProgramRunner][WARNING] (default) Error message from external application: Použití: java -jar app.jar <host> <port> <odesilatel> <prijemce> <predmet> <zprava>
+Např.: java -jar app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+
+[17:22:42][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 0
+[17:22:42][WaitKw][INFO] Waiting: 500 ms
+[17:22:42][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test odeslání neplatného emailu' passed
+[17:22:42][MessageBuffer][INFO] Message buffer cleared
+[17:22:43][MessageBuffer][INFO] Message buffer cleared
+[17:22:43][MessageBuffer][INFO] Message buffer cleared
+[17:22:43][SMTPEmailServer][INFO] (server-1) SMTP email server [server-1] terminated
+[17:22:43][NATTCore][INFO] Test executing finished
+[17:22:43][NATTCore][INFO] Start generating test report
+[17:22:43][TestReportGenerator][INFO] Report saved to file
+[17:22:43][NATTCore][INFO] All test cases passed.
+[17:22:43][NATTCore][INFO] Final score: 4,000000
+[17:22:43][NATTCore][INFO] Testing done. Leaving status: PASSED

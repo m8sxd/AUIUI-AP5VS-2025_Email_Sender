@@ -1,0 +1,4 @@
+[16:51:34][NATTCore][INFO] Entering to the server host mode ...
+[16:51:34][MessageBuffer][INFO] Message buffer created for module with name: email-server
+[16:51:34][SMTPEmailServer][INFO] (email-server) SMTP Email Server is listening on port: 9999
+[16:55:27][MessageBuffer][INFO] Message added to buffer [ Mod: email-server | Tag: Testovani s NATT ] Content: 'Toto je testovaci zprava, kterou NATT zachyti.'

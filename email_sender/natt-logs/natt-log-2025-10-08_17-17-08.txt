@@ -1,0 +1,81 @@
+[17:17:08][PluginLoader][INFO] No plugins found.
+[17:17:08][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[17:17:08][NATTCore][INFO] Working directory path: C:\Users\p\Desktop\AP5VS\email_sender
+[17:17:08][NATTCore][INFO] Start loading of the configuration file ...
+[17:17:09][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/email-sender-config/-/raw/main/test-config-1.yaml?ref_type=heads)
+[17:17:09][NATTCore][INFO] Configuration loading done
+[17:17:09][NATTCore][INFO] Start building test structure according to the configuration ...
+[17:17:09][NATTCore][INFO] Test structure ...
+[17:17:09][NATTCore][INFO] Test structure building done
+[17:17:09][NATTCore][INFO] Start test executing ...
+[17:17:09][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[17:17:09][NATTCore][INFO] Starts execution on the root keyword  ...
+[17:17:09][MessageBuffer][INFO] Message buffer created for module with name: server-1
+[17:17:09][SMTPEmailServer][INFO] (server-1) SMTP Email Server is listening on port: 9999
+[17:17:09][TestSuiteKw][INFO] Test case 'Test odeslání emailu' starts executing now
+[17:17:09][MessageBuffer][INFO] Message buffer created for module with name: default
+[17:17:09][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+[17:17:09][ProcessManager][INFO] New PID (30244) added to file
+[17:17:09][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[17:17:09][ProcessManager][INFO] PID (30244) removed from file
+[17:17:09][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[17:17:09][ExternalProgramRunner][WARNING] (default) Error message from external application: Error: Unable to access jarfile app/build/libs/app.jar
+
+[17:17:14][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[17:17:14][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 0
+[17:17:14][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Expected value '1,000000' must be same as the value of the variable '0')
+[17:17:14][WaitKw][INFO] Waiting: 500 ms
+[17:17:15][TestSuiteKw][ERROR] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test odeslání emailu' failed
+[17:17:15][MessageBuffer][INFO] Message buffer cleared
+[17:17:16][TestSuiteKw][INFO] Test case 'Test obsahu emailu 1' starts executing now
+[17:17:16][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1 'Text Message'
+[17:17:16][ProcessManager][INFO] New PID (10228) added to file
+[17:17:16][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[17:17:16][ProcessManager][INFO] PID (10228) removed from file
+[17:17:16][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[17:17:16][ExternalProgramRunner][WARNING] (default) Error message from external application: Error: Unable to access jarfile app/build/libs/app.jar
+
+[17:17:21][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[17:17:21][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 
+[17:17:21][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable '' must equals expected text 'Text Message')
+[17:17:21][WaitKw][INFO] Waiting: 500 ms
+[17:17:21][TestSuiteKw][ERROR] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test obsahu emailu 1' failed
+[17:17:21][MessageBuffer][INFO] Message buffer cleared
+[17:17:22][TestSuiteKw][INFO] Test case 'Test obsahu emailu 2' starts executing now
+[17:17:22][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com Subject1111 'Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.'
+[17:17:22][ProcessManager][INFO] New PID (14908) added to file
+[17:17:22][WaitUntilKw][INFO] Waiting for action. Actions count: 1, Time out: 5000 ms
+[17:17:22][ProcessManager][INFO] PID (14908) removed from file
+[17:17:22][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[17:17:22][ExternalProgramRunner][WARNING] (default) Error message from external application: Error: Unable to access jarfile app/build/libs/app.jar
+
+[17:17:27][WaitUntilKw][WARNING] Timeout.. Action was not invoked!
+[17:17:27][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 
+[17:17:27][AssertEqualsKw][WARNING] Assertion failed. True was expected as the result. Condition: (Value of variable '' must contains expected text 'Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Proin mattis lacinia justo. Curabitur bibendum justo non orci. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.')
+[17:17:27][WaitKw][INFO] Waiting: 500 ms
+[17:17:27][TestSuiteKw][ERROR] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test obsahu emailu 2' failed
+[17:17:28][MessageBuffer][INFO] Message buffer cleared
+[17:17:28][TestSuiteKw][INFO] Test case 'Test odeslání neplatného emailu' starts executing now
+[17:17:28][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999 sender@email.com recipient@email.com
+[17:17:28][ProcessManager][INFO] New PID (26560) added to file
+[17:17:28][WaitKw][INFO] Waiting: 3000 ms
+[17:17:28][ProcessManager][INFO] PID (26560) removed from file
+[17:17:28][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[17:17:28][ExternalProgramRunner][WARNING] (default) Error message from external application: Error: Unable to access jarfile app/build/libs/app.jar
+
+[17:17:31][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 0
+[17:17:31][WaitKw][INFO] Waiting: 500 ms
+[17:17:32][TestSuiteKw][INFO] Test suite 'Zakladní test odesílání Emailů' - Test case 'Test odeslání neplatného emailu' passed
+[17:17:32][MessageBuffer][INFO] Message buffer cleared
+[17:17:32][MessageBuffer][INFO] Message buffer cleared
+[17:17:32][MessageBuffer][INFO] Message buffer cleared
+[17:17:32][SMTPEmailServer][INFO] (server-1) SMTP email server [server-1] terminated
+[17:17:32][NATTCore][INFO] Test executing finished
+[17:17:32][NATTCore][INFO] Start generating test report
+[17:17:33][TestReportGenerator][INFO] Report saved to file
+[17:17:33][NATTCore][WARNING] Failed test cases: "Test odeslání emailu", "Test obsahu emailu 1", "Test obsahu emailu 2"
+[17:17:33][NATTCore][INFO] Final score: 1,000000
+[17:17:33][NATTCore][ERROR] Testing done. Leaving status: FAILED
